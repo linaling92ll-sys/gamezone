@@ -17,7 +17,7 @@ Webbplatsen består av följande sidor:
 Webbplatsen publiceras via Netlify.
 Netlify används för att hosta den statiska webbplatsen, som är byggd med HTML och CSS.
 
-**Webbplats:** [GAMEZONE]()
+**Webbplats:** [GAMEZONE](https://spectacular-yeot-c74c43.netlify.app/)
 
 ## Tekniker
 Följande tekniker har använts:
